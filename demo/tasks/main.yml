@@ -1,0 +1,5 @@
+- import_tasks: httpd.yml
+- name: install the docker  
+  package:
+      name: docker 
+      state: present
